@@ -1,2 +1,0 @@
-# LamarMayar
-School Project
